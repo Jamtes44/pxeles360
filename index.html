@@ -284,7 +284,8 @@
     var v=document.getElementById('heroVideo'), START=1.8, END=13.7;
     function jump(){ try{ v.currentTime=START; }catch(e){} }
     v.addEventListener('loadedmetadata', jump);
-    v.addEventListener('playing', function(){ v.classList.add('on'); });
+    // se muestra solo cuando ya está en la parte limpia; antes se ve el póster
+    v.addEventListener('timeupdate', function(){ if(v.currentTime >= START-0.05 && v.currentTime <= END){ v.classList.add('on'); } });
     v.addEventListener('timeupdate', function(){ if(v.currentTime > END){ jump(); } });
     v.addEventListener('ended', function(){ jump(); v.play(); });
     var p=v.play(); if(p&&p.catch){ p.catch(function(){}); }
