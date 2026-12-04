@@ -1,0 +1,577 @@
+<!DOCTYPE html><html lang="es" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PXELES360 S.A.S — Plataforma 360° VIP 4K y contenido para eventos</title>
+  <meta name="description" content="PXELES360 S.A.S: plataforma 360° VIP 4K, cobertura de eventos y contenido para redes con entrega inmediata. Cotiza por WhatsApp.">
+  <link rel="icon" href="img/logo.jpg">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#C9A24B',
+        'on-primary': '#0A0A0A',
+        'primary-container': '#402D00',
+        'on-primary-container': '#FFDF9E',
+        'gold-light': '#EBC166',
+        'gold-muted': '#94721F',
+        'surface': '#0A0A0A',
+        'on-surface': '#F8EFE5',
+        'surface-container-low': '#121110',
+        'surface-container': '#1A1815',
+        'surface-container-high': '#24201B',
+        'on-surface-variant': '#CDC5BB',
+        'outline': '#635E55',
+        'outline-variant': '#343029',
+        'rec-red': '#E5262B',
+        'on-rec-red': '#FFFFFF',
+        'neon-magenta': '#E639B8',
+        'neon-violet': '#8B3DFF',
+        'white': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Oswald"', 'sans-serif'],
+        'headline': ['"Oswald"', 'sans-serif'],
+        'title': ['"Oswald"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Oswald"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '68px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['44px', { lineHeight: '48px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '32px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'title-lg': ['22px', { lineHeight: '28px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['16px', { lineHeight: '20px', letterSpacing: '1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '1.5px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '300ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600;700&amp;family=Oswald:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="min-h-screen bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Header fijo -->
+  <header class="sticky top-0 z-50 border-b border-outline-variant bg-surface">
+    <div class="mx-auto flex max-w-7xl items-center justify-between gap-4 px-5 py-3.5 lg:px-8">
+      <!-- Logo PXELES360 S.A.S -->
+      <a href="#inicio" class="flex items-center gap-3 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm" aria-label="PXELES360 S.A.S Inicio">
+        <img src="img/logo.jpg" alt="" width="48" height="48" class="h-12 w-12 shrink-0 rounded-full">
+        <div class="flex flex-col">
+          <span class="font-headline text-title-lg uppercase leading-none text-white" data-design-text-token="title-lg">PXELES360</span>
+          <span class="font-label text-label-sm uppercase text-primary" data-design-text-token="label-sm">S.A.S</span>
+        </div>
+      </a>
+
+      <!-- Navegación Desktop -->
+      <nav aria-label="Navegación principal" class="hidden items-center gap-8 md:flex">
+        <a href="#servicios" class="font-label text-label-lg uppercase text-on-surface-variant transition-colors duration-state-change ease-state-change hover:text-primary" data-design-text-token="label-lg">Servicios</a>
+        <a href="#como-funciona" class="font-label text-label-lg uppercase text-on-surface-variant transition-colors duration-state-change ease-state-change hover:text-primary" data-design-text-token="label-lg">Cómo funciona</a>
+        <a href="#eventos" class="font-label text-label-lg uppercase text-on-surface-variant transition-colors duration-state-change ease-state-change hover:text-primary" data-design-text-token="label-lg">Eventos</a>
+        <a href="#contacto" class="font-label text-label-lg uppercase text-on-surface-variant transition-colors duration-state-change ease-state-change hover:text-primary" data-design-text-token="label-lg">Contacto</a>
+      </nav>
+
+      <!-- CTA Header + Menú móvil -->
+      <div class="flex items-center gap-3">
+        <a href="https://wa.me/573207857044" target="_blank" rel="noopener noreferrer" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center gap-2 rounded-full bg-primary px-5 py-2.5 text-on-primary font-label text-label-lg uppercase transition-colors duration-state-change ease-state-change hover:bg-gold-light focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-light">
+          <span data-design-text-token="label-lg">Cotiza tu evento</span>
+        </a>
+
+        <button id="mobile-menu-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-nav" class="inline-flex md:hidden items-center justify-center rounded-full border border-outline-variant bg-surface-container p-2.5 text-on-surface transition-colors duration-state-change ease-state-change hover:border-primary hover:text-primary">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Panel de navegación móvil -->
+    <nav id="mobile-nav" aria-label="Navegación móvil" class="hidden border-t border-outline-variant bg-surface-container-low px-5 py-4 md:hidden">
+      <div class="flex flex-col gap-3">
+        <a href="#servicios" class="font-label text-label-lg uppercase text-on-surface py-1 hover:text-primary" data-design-text-token="label-lg">Servicios</a>
+        <a href="#como-funciona" class="font-label text-label-lg uppercase text-on-surface py-1 hover:text-primary" data-design-text-token="label-lg">Cómo funciona</a>
+        <a href="#eventos" class="font-label text-label-lg uppercase text-on-surface py-1 hover:text-primary" data-design-text-token="label-lg">Eventos</a>
+        <a href="#contacto" class="font-label text-label-lg uppercase text-on-surface py-1 hover:text-primary" data-design-text-token="label-lg">Contacto</a>
+        <a href="https://wa.me/573207857044" target="_blank" rel="noopener noreferrer" class="mt-2 inline-flex items-center justify-center rounded-full bg-primary px-5 py-3 text-on-primary font-label text-label-lg uppercase" data-design-text-token="label-lg">Cotiza tu evento</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero dividido -->
+    <section id="inicio" class="border-b border-outline-variant bg-surface py-12 lg:py-20">
+      <div class="mx-auto grid max-w-7xl grid-cols-1 items-center gap-10 px-5 lg:grid-cols-12 lg:gap-12 lg:px-8">
+        <!-- Columna izquierda: copy y CTAs -->
+        <div class="flex flex-col items-start gap-6 lg:col-span-7">
+          <!-- Indicador REC gráfico -->
+          <div class="flex flex-wrap items-center gap-3">
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center gap-2 rounded-full border border-outline-variant bg-surface-container-high px-3.5 py-1 text-white">
+              <span class="h-2 w-2 rounded-full bg-rec-red" aria-hidden="true"></span>
+              <span class="font-label text-label-sm uppercase" data-design-text-token="label-sm">REC · 4K VIP</span>
+            </span>
+            <span class="font-label text-label-sm uppercase text-primary" data-design-text-token="label-sm">Productora audiovisual</span>
+          </div>
+
+          <h1 class="font-display text-display-lg-mobile lg:text-display-lg uppercase text-white text-balance" data-design-text-token="display-lg">
+            Recuerdos en movimiento
+          </h1>
+
+          <p class="max-w-prose font-body text-body-lg text-on-surface-variant text-pretty" data-design-text-token="body-lg">
+            Plataforma 360° VIP 4K y contenido para tus redes, con entrega inmediata.
+          </p>
+
+          <p class="font-title text-title-lg uppercase text-primary" data-design-text-token="title-lg">
+            Originales y auténticos como tú
+          </p>
+
+          <div class="flex flex-wrap items-center gap-4 pt-2">
+            <a href="https://wa.me/573207857044" target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-2 rounded-full bg-primary px-6 py-3.5 text-on-primary font-label text-label-lg uppercase transition-colors duration-state-change ease-state-change hover:bg-gold-light focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-light">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chat</span>
+              <span data-design-text-token="label-lg">Cotizar por WhatsApp</span>
+            </a>
+
+            <a href="#eventos" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 rounded-full border border-primary bg-surface-container-low px-6 py-3.5 text-primary font-label text-label-lg uppercase transition-colors duration-state-change ease-state-change hover:bg-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              <span data-design-text-token="label-lg">Ver eventos</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Columna derecha: foto vertical alta con marco dorado -->
+        <div class="flex justify-center lg:col-span-5 lg:justify-end">
+          <div class="relative w-full max-w-sm">
+            <!-- Acento neón sutil en esquinas (detalle de luces de evento) -->
+            <div class="pointer-events-none absolute -top-1.5 -left-1.5 h-8 w-8 border-t-2 border-l-2 border-neon-magenta rounded-tl-md" aria-hidden="true"></div>
+            <div class="pointer-events-none absolute -bottom-1.5 -right-1.5 h-8 w-8 border-b-2 border-r-2 border-neon-violet rounded-br-md" aria-hidden="true"></div>
+
+            <div class="relative overflow-hidden rounded-xl border-2 border-primary bg-surface-container-low">
+              <img src="img/05_evento-pareja.jpg" alt="Pareja celebrando y girando en la plataforma 360° VIP 4K de PXELES360" class="aspect-[9/16] w-full object-cover">
+              <!-- Overlay superior estilo visor de cámara -->
+              <div class="absolute inset-x-0 top-0 flex items-center justify-between bg-surface/80 px-4 py-3 border-b border-outline-variant">
+                <span class="inline-flex items-center gap-2">
+                  <span class="h-2.5 w-2.5 rounded-full bg-rec-red" aria-hidden="true"></span>
+                  <span class="font-label text-label-sm uppercase text-white" data-design-text-token="label-sm">REC</span>
+                </span>
+                <span class="font-label text-label-sm uppercase text-primary" data-design-text-token="label-sm">360° VIP 4K</span>
+              </div>
+              <!-- Overlay inferior -->
+              <div class="absolute inset-x-0 bottom-0 bg-surface/90 px-4 py-3 border-t border-outline-variant flex items-center justify-between">
+                <span class="font-label text-label-sm uppercase text-on-surface" data-design-text-token="label-sm">Entrega inmediata</span>
+                <span class="material-symbols-outlined text-primary text-title-lg" aria-hidden="true">360</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Servicios en 3 tarjetas -->
+    <section id="servicios" class="border-b border-outline-variant bg-surface-container-low py-16 lg:py-20">
+      <div class="mx-auto max-w-7xl px-5 lg:px-8">
+        <div class="mb-10 flex flex-col gap-3">
+          <span class="font-label text-label-sm uppercase text-primary" data-design-text-token="label-sm">Servicios</span>
+          <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg uppercase text-white text-balance" data-design-text-token="headline-lg">
+            Producción fuera de serie para cada momento
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 gap-6 md:grid-cols-3 items-stretch">
+          <!-- Tarjeta 1 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex h-full flex-col justify-between gap-6 rounded-lg border border-outline-variant bg-surface-container p-6 text-on-surface transition-colors duration-state-change ease-state-change hover:border-primary">
+            <div class="flex flex-col gap-4">
+              <div class="flex items-center justify-between">
+                <span class="material-symbols-outlined text-headline-md text-primary" aria-hidden="true">360</span>
+                <span class="h-1 w-8 rounded-full bg-neon-magenta" aria-hidden="true"></span>
+              </div>
+              <header class="flex flex-col gap-1">
+                <h3 class="font-title text-title-lg uppercase text-white" data-design-text-token="title-lg">Plataforma 360° VIP 4K</h3>
+                <p class="font-body text-body-sm text-primary" data-design-text-token="body-sm">Videos fuera de serie</p>
+              </header>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Videos giratorios en 4K para que tus invitados brillen, con entrega inmediata para compartir en pleno evento.
+              </p>
+            </div>
+          </article>
+
+          <!-- Tarjeta 2 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex h-full flex-col justify-between gap-6 rounded-lg border border-outline-variant bg-surface-container p-6 text-on-surface transition-colors duration-state-change ease-state-change hover:border-primary">
+            <div class="flex flex-col gap-4">
+              <div class="flex items-center justify-between">
+                <span class="material-symbols-outlined text-headline-md text-primary" aria-hidden="true">videocam</span>
+                <span class="h-1 w-8 rounded-full bg-neon-violet" aria-hidden="true"></span>
+              </div>
+              <header class="flex flex-col gap-1">
+                <h3 class="font-title text-title-lg uppercase text-white" data-design-text-token="title-lg">Cobertura de eventos</h3>
+                <p class="font-body text-body-sm text-primary" data-design-text-token="body-sm">Registro audiovisual completo</p>
+              </header>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Registramos tu celebración o evento de marca para que te quede el recuerdo en movimiento.
+              </p>
+            </div>
+          </article>
+
+          <!-- Tarjeta 3 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex h-full flex-col justify-between gap-6 rounded-lg border border-outline-variant bg-surface-container p-6 text-on-surface transition-colors duration-state-change ease-state-change hover:border-primary">
+            <div class="flex flex-col gap-4">
+              <div class="flex items-center justify-between">
+                <span class="material-symbols-outlined text-headline-md text-primary" aria-hidden="true">movie_edit</span>
+                <span class="h-1 w-8 rounded-full bg-rec-red" aria-hidden="true"></span>
+              </div>
+              <header class="flex flex-col gap-1">
+                <h3 class="font-title text-title-lg uppercase text-white" data-design-text-token="title-lg">Contenido para redes</h3>
+                <p class="font-body text-body-sm text-primary" data-design-text-token="body-sm">Formato vertical listo para publicar</p>
+              </header>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Reels verticales pensados para destacar en Instagram y redes sociales con ritmo, nitidez y estilo propio.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cómo funciona en 3 pasos -->
+    <section id="como-funciona" class="border-b border-outline-variant bg-surface py-16 lg:py-20">
+      <div class="mx-auto max-w-7xl px-5 lg:px-8">
+        <div class="mb-10 flex flex-col gap-3">
+          <span class="font-label text-label-sm uppercase text-primary" data-design-text-token="label-sm">Cómo funciona</span>
+          <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg uppercase text-white text-balance" data-design-text-token="headline-lg">
+            Del giro en plataforma a tus redes en segundos
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 gap-6 md:grid-cols-3 items-stretch">
+          <div class="flex flex-col gap-4 rounded-lg border border-outline-variant bg-surface-container-low p-6">
+            <div class="flex items-center gap-3">
+              <span class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-primary bg-surface-container text-primary">
+                <span class="material-symbols-outlined" aria-hidden="true">event_available</span>
+              </span>
+              <span class="font-label text-label-sm uppercase text-primary" data-design-text-token="label-sm">Paso 1</span>
+            </div>
+            <h3 class="font-title text-title-lg uppercase text-white" data-design-text-token="title-lg">Reservas</h3>
+            <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Escríbenos por WhatsApp, cuéntanos la fecha y el tipo de evento y aparta tu experiencia 360°.
+            </p>
+          </div>
+
+          <div class="flex flex-col gap-4 rounded-lg border border-outline-variant bg-surface-container-low p-6">
+            <div class="flex items-center gap-3">
+              <span class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-primary bg-surface-container text-primary">
+                <span class="material-symbols-outlined" aria-hidden="true">motion_photos_on</span>
+              </span>
+              <span class="font-label text-label-sm uppercase text-primary" data-design-text-token="label-sm">Paso 2</span>
+            </div>
+            <h3 class="font-title text-title-lg uppercase text-white" data-design-text-token="title-lg">Giras en la plataforma</h3>
+            <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Sube con tus invitados y deja que la cámara 4K capture cada ángulo en movimiento.
+            </p>
+          </div>
+
+          <div class="flex flex-col gap-4 rounded-lg border border-outline-variant bg-surface-container-low p-6">
+            <div class="flex items-center gap-3">
+              <span class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-primary bg-surface-container text-primary">
+                <span class="material-symbols-outlined" aria-hidden="true">bolt</span>
+              </span>
+              <span class="font-label text-label-sm uppercase text-primary" data-design-text-token="label-sm">Paso 3</span>
+            </div>
+            <h3 class="font-title text-title-lg uppercase text-white" data-design-text-token="title-lg">Te llevas tu video al instante</h3>
+            <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Entrega inmediata: tu video queda listo para publicar en tus redes.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Eventos que cubrimos -->
+    <section id="eventos" class="border-b border-outline-variant bg-surface-container-low py-16 lg:py-20">
+      <div class="mx-auto max-w-7xl px-5 lg:px-8">
+        <div class="mb-10 flex flex-col gap-3 md:flex-row md:items-end md:justify-between">
+          <div class="flex flex-col gap-3">
+            <span class="font-label text-label-sm uppercase text-primary" data-design-text-token="label-sm">Eventos que cubrimos</span>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg uppercase text-white text-balance" data-design-text-token="headline-lg">
+              Brilla con nosotros en cada celebración
+            </h2>
+          </div>
+          <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+            Producción adaptada a la energía de tu público.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-2 gap-4 sm:grid-cols-3">
+          <div class="flex min-w-0 flex-col items-start gap-3 rounded-lg border border-outline-variant bg-surface-container p-4 transition-colors duration-state-change ease-state-change hover:border-primary">
+            <span class="material-symbols-outlined text-primary text-headline-md" aria-hidden="true">favorite</span>
+            <span class="font-title text-title-lg uppercase text-white" data-design-text-token="title-lg">Bodas</span>
+          </div>
+
+          <div class="flex min-w-0 flex-col items-start gap-3 rounded-lg border border-outline-variant bg-surface-container p-4 transition-colors duration-state-change ease-state-change hover:border-primary">
+            <span class="material-symbols-outlined text-primary text-headline-md" aria-hidden="true">auto_awesome</span>
+            <span class="font-title text-title-lg uppercase text-white" data-design-text-token="title-lg">Quinces</span>
+          </div>
+
+          <div class="flex min-w-0 flex-col items-start gap-3 rounded-lg border border-outline-variant bg-surface-container p-4 transition-colors duration-state-change ease-state-change hover:border-primary">
+            <span class="material-symbols-outlined text-primary text-headline-md" aria-hidden="true">school</span>
+            <span class="font-title text-title-lg uppercase text-white" data-design-text-token="title-lg">Grados</span>
+          </div>
+
+          <div class="flex min-w-0 flex-col items-start gap-3 rounded-lg border border-outline-variant bg-surface-container p-4 transition-colors duration-state-change ease-state-change hover:border-primary">
+            <span class="material-symbols-outlined text-primary text-headline-md" aria-hidden="true">apartment</span>
+            <span class="font-title text-title-lg uppercase text-white" data-design-text-token="title-lg">Empresariales</span>
+          </div>
+
+          <div class="flex min-w-0 flex-col items-start gap-3 rounded-lg border border-outline-variant bg-surface-container p-4 transition-colors duration-state-change ease-state-change hover:border-primary">
+            <span class="material-symbols-outlined text-primary text-headline-md" aria-hidden="true">groups</span>
+            <span class="font-title text-title-lg uppercase text-white" data-design-text-token="title-lg">Convenciones</span>
+          </div>
+
+          <div class="flex min-w-0 flex-col items-start gap-3 rounded-lg border border-outline-variant bg-surface-container p-4 transition-colors duration-state-change ease-state-change hover:border-primary">
+            <span class="material-symbols-outlined text-primary text-headline-md" aria-hidden="true">celebration</span>
+            <span class="font-title text-title-lg uppercase text-white" data-design-text-token="title-lg">Fiestas</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Galería tipo grid de reels verticales -->
+    <section id="galeria" class="border-b border-outline-variant bg-surface py-16 lg:py-20">
+      <div class="mx-auto max-w-7xl px-5 lg:px-8">
+        <div class="mb-10 flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
+          <div class="flex flex-col gap-3">
+            <span class="inline-flex items-center gap-2 font-label text-label-sm uppercase text-primary" data-design-text-token="label-sm">
+              <span class="h-2 w-2 rounded-full bg-rec-red" aria-hidden="true"></span>
+              Reels en acción
+            </span>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg uppercase text-white text-balance" data-design-text-token="headline-lg">
+              Mira nuestros últimos giros en @pxeles360_s.a.s
+            </h2>
+          </div>
+
+          <a href="https://www.instagram.com/pxeles360_s.a.s/" target="_blank" rel="noopener noreferrer" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex shrink-0 items-center justify-center gap-2 self-start whitespace-nowrap rounded-full border border-primary bg-surface-container-low px-6 py-3.5 text-primary font-label text-label-lg uppercase transition-colors duration-state-change ease-state-change hover:bg-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            <span data-design-text-token="label-lg">Seguir en Instagram</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-2 gap-4 sm:gap-5 lg:grid-cols-4">
+          <a href="https://www.instagram.com/pxeles360_s.a.s/" target="_blank" rel="noopener noreferrer" class="group relative overflow-hidden rounded-lg border border-outline-variant bg-surface-container transition-colors duration-state-change ease-state-change hover:border-primary">
+            <img src="img/06_cosplay-dorado.jpg" alt="Cosplayer con armadura dorada en la plataforma 360 de PXELES360" loading="lazy" class="aspect-[9/16] w-full object-cover transition-transform duration-surface-enter group-hover:scale-105">
+            <div class="absolute top-3 left-3 inline-flex items-center gap-1.5 rounded-full bg-surface/85 px-2.5 py-1 border border-outline-variant">
+              <span class="h-2 w-2 rounded-full bg-rec-red" aria-hidden="true"></span>
+              <span class="font-label text-label-sm uppercase text-white">REC</span>
+            </div>
+            <div class="relative border-t border-neon-violet bg-surface/95 p-4">
+              <p class="font-title text-title-lg uppercase text-white">Galaxy Con</p>
+              <p class="font-body text-body-sm text-primary">Plataforma 360°</p>
+            </div>
+          </a>
+          <a href="https://www.instagram.com/pxeles360_s.a.s/" target="_blank" rel="noopener noreferrer" class="group relative overflow-hidden rounded-lg border border-outline-variant bg-surface-container transition-colors duration-state-change ease-state-change hover:border-primary">
+            <img src="img/12_reel-12.jpg" alt="Rockero con guitarra girando en la plataforma 360 de PXELES360" loading="lazy" class="aspect-[9/16] w-full object-cover transition-transform duration-surface-enter group-hover:scale-105">
+            <div class="absolute top-3 left-3 inline-flex items-center gap-1.5 rounded-full bg-surface/85 px-2.5 py-1 border border-outline-variant">
+              <span class="h-2 w-2 rounded-full bg-rec-red" aria-hidden="true"></span>
+              <span class="font-label text-label-sm uppercase text-white">REC</span>
+            </div>
+            <div class="relative border-t border-primary bg-surface/95 p-4">
+              <p class="font-title text-title-lg uppercase text-white">Galaxy Con</p>
+              <p class="font-body text-body-sm text-primary">Plataforma 360°</p>
+            </div>
+          </a>
+          <a href="https://www.instagram.com/pxeles360_s.a.s/" target="_blank" rel="noopener noreferrer" class="group relative overflow-hidden rounded-lg border border-outline-variant bg-surface-container transition-colors duration-state-change ease-state-change hover:border-primary">
+            <img src="img/01_avion-saxo.jpg" alt="Equipo PXELES360 con saxofonista junto a una avioneta" loading="lazy" class="aspect-[9/16] w-full object-cover transition-transform duration-surface-enter group-hover:scale-105">
+            <div class="absolute top-3 left-3 inline-flex items-center gap-1.5 rounded-full bg-surface/85 px-2.5 py-1 border border-outline-variant">
+              <span class="h-2 w-2 rounded-full bg-rec-red" aria-hidden="true"></span>
+              <span class="font-label text-label-sm uppercase text-white">REC</span>
+            </div>
+            <div class="relative border-t border-neon-magenta bg-surface/95 p-4">
+              <p class="font-title text-title-lg uppercase text-white">Saxo a 5.000 pies</p>
+              <p class="font-body text-body-sm text-primary">Contenido para redes</p>
+            </div>
+          </a>
+          <a href="https://www.instagram.com/pxeles360_s.a.s/" target="_blank" rel="noopener noreferrer" class="group relative overflow-hidden rounded-lg border border-outline-variant bg-surface-container transition-colors duration-state-change ease-state-change hover:border-primary">
+            <img src="img/03_auto.jpg" alt="Grabación dentro de un auto de lujo" loading="lazy" class="aspect-[9/16] w-full object-cover transition-transform duration-surface-enter group-hover:scale-105">
+            <div class="absolute top-3 left-3 inline-flex items-center gap-1.5 rounded-full bg-surface/85 px-2.5 py-1 border border-outline-variant">
+              <span class="h-2 w-2 rounded-full bg-rec-red" aria-hidden="true"></span>
+              <span class="font-label text-label-sm uppercase text-white">REC</span>
+            </div>
+            <div class="relative border-t border-primary bg-surface/95 p-4">
+              <p class="font-title text-title-lg uppercase text-white">Autos de lujo</p>
+              <p class="font-body text-body-sm text-primary">Contenido para redes</p>
+            </div>
+          </a>
+          <a href="https://www.instagram.com/pxeles360_s.a.s/" target="_blank" rel="noopener noreferrer" class="group relative overflow-hidden rounded-lg border border-outline-variant bg-surface-container transition-colors duration-state-change ease-state-change hover:border-primary">
+            <img src="img/07_cosplay-alas.jpg" alt="Cosplayer con alas violetas y corona" loading="lazy" class="aspect-[9/16] w-full object-cover transition-transform duration-surface-enter group-hover:scale-105">
+            <div class="absolute top-3 left-3 inline-flex items-center gap-1.5 rounded-full bg-surface/85 px-2.5 py-1 border border-outline-variant">
+              <span class="h-2 w-2 rounded-full bg-rec-red" aria-hidden="true"></span>
+              <span class="font-label text-label-sm uppercase text-white">REC</span>
+            </div>
+            <div class="relative border-t border-neon-magenta bg-surface/95 p-4">
+              <p class="font-title text-title-lg uppercase text-white">Convenciones</p>
+              <p class="font-body text-body-sm text-primary">Cosplay en 360°</p>
+            </div>
+          </a>
+          <a href="https://www.instagram.com/pxeles360_s.a.s/" target="_blank" rel="noopener noreferrer" class="group relative overflow-hidden rounded-lg border border-outline-variant bg-surface-container transition-colors duration-state-change ease-state-change hover:border-primary">
+            <img src="img/02_pilotos.jpg" alt="Pilotos en cabina grabando un reel" loading="lazy" class="aspect-[9/16] w-full object-cover transition-transform duration-surface-enter group-hover:scale-105">
+            <div class="absolute top-3 left-3 inline-flex items-center gap-1.5 rounded-full bg-surface/85 px-2.5 py-1 border border-outline-variant">
+              <span class="h-2 w-2 rounded-full bg-rec-red" aria-hidden="true"></span>
+              <span class="font-label text-label-sm uppercase text-white">REC</span>
+            </div>
+            <div class="relative border-t border-primary bg-surface/95 p-4">
+              <p class="font-title text-title-lg uppercase text-white">En la cabina</p>
+              <p class="font-body text-body-sm text-primary">Contenido para redes</p>
+            </div>
+          </a>
+          <a href="https://www.instagram.com/pxeles360_s.a.s/" target="_blank" rel="noopener noreferrer" class="group relative overflow-hidden rounded-lg border border-outline-variant bg-surface-container transition-colors duration-state-change ease-state-change hover:border-primary">
+            <img src="img/09_cosplay-conejo.jpg" alt="Cosplayer con orejas de conejo y vestido rojo" loading="lazy" class="aspect-[9/16] w-full object-cover transition-transform duration-surface-enter group-hover:scale-105">
+            <div class="absolute top-3 left-3 inline-flex items-center gap-1.5 rounded-full bg-surface/85 px-2.5 py-1 border border-outline-variant">
+              <span class="h-2 w-2 rounded-full bg-rec-red" aria-hidden="true"></span>
+              <span class="font-label text-label-sm uppercase text-white">REC</span>
+            </div>
+            <div class="relative border-t border-neon-violet bg-surface/95 p-4">
+              <p class="font-title text-title-lg uppercase text-white">Convenciones</p>
+              <p class="font-body text-body-sm text-primary">Cosplay en 360°</p>
+            </div>
+          </a>
+          <a href="https://www.instagram.com/pxeles360_s.a.s/" target="_blank" rel="noopener noreferrer" class="group relative overflow-hidden rounded-lg border border-outline-variant bg-surface-container transition-colors duration-state-change ease-state-change hover:border-primary">
+            <img src="img/11_reel-11.jpg" alt="Cosplayer y niño girando juntos en la plataforma 360" loading="lazy" class="aspect-[9/16] w-full object-cover transition-transform duration-surface-enter group-hover:scale-105">
+            <div class="absolute top-3 left-3 inline-flex items-center gap-1.5 rounded-full bg-surface/85 px-2.5 py-1 border border-outline-variant">
+              <span class="h-2 w-2 rounded-full bg-rec-red" aria-hidden="true"></span>
+              <span class="font-label text-label-sm uppercase text-white">REC</span>
+            </div>
+            <div class="relative border-t border-neon-magenta bg-surface/95 p-4">
+              <p class="font-title text-title-lg uppercase text-white">Para toda la familia</p>
+              <p class="font-body text-body-sm text-primary">Plataforma 360°</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Franja de cifras -->
+    <section aria-label="Cifras de comunidad" class="border-b border-outline-variant bg-surface-container-low py-12 lg:py-16">
+      <div class="mx-auto grid max-w-5xl grid-cols-1 gap-8 px-5 text-center sm:grid-cols-2 lg:px-8">
+        <div class="flex flex-col items-center gap-2 rounded-lg border border-outline-variant bg-surface-container p-8">
+          <span class="font-display text-display-lg-mobile lg:text-display-lg uppercase text-primary tabular-nums" data-design-text-token="display-lg">+42 MIL</span>
+          <span class="font-body text-body-lg text-on-surface" data-design-text-token="body-lg">Seguidores en Instagram</span>
+        </div>
+
+        <div class="flex flex-col items-center gap-2 rounded-lg border border-outline-variant bg-surface-container p-8">
+          <span class="font-display text-display-lg-mobile lg:text-display-lg uppercase text-primary tabular-nums" data-design-text-token="display-lg">+2.900</span>
+          <span class="font-body text-body-lg text-on-surface" data-design-text-token="body-lg">Publicaciones en Instagram</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="border-b border-outline-variant bg-surface py-16 lg:py-20">
+      <div class="mx-auto grid max-w-7xl grid-cols-1 items-center gap-10 px-5 lg:grid-cols-12 lg:px-8">
+        <div class="flex flex-col items-start gap-5 lg:col-span-7">
+          <span class="font-label text-label-sm uppercase text-primary" data-design-text-token="label-sm">Contacto directo</span>
+          <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg uppercase text-white text-balance" data-design-text-token="headline-lg">
+            Reserva tu plataforma 360° VIP
+          </h2>
+          <p class="font-title text-title-lg uppercase text-primary" data-design-text-token="title-lg">
+            Trabajamos con amor
+          </p>
+          <p class="max-w-prose font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+            Escríbenos directamente por WhatsApp para consultar disponibilidad de fecha y llevar la experiencia 360° 4K a tu evento.
+          </p>
+        </div>
+
+        <div class="flex flex-col gap-5 rounded-xl border border-primary bg-surface-container p-6 sm:p-8 lg:col-span-5">
+          <div class="flex flex-col gap-1">
+            <span class="font-label text-label-sm uppercase text-on-surface-variant" data-design-text-token="label-sm">WhatsApp</span>
+            <span class="font-headline text-headline-md uppercase text-white tabular-nums" data-design-text-token="headline-md">320 785 7044</span>
+          </div>
+
+          <div class="flex flex-col gap-1 border-t border-outline-variant pt-4">
+            <span class="font-label text-label-sm uppercase text-on-surface-variant" data-design-text-token="label-sm">Ciudad y cobertura</span>
+            <span class="font-body text-body-md text-primary" data-design-text-token="body-md">[Ciudad / Zona de cobertura editable]</span>
+          </div>
+
+          <a href="https://wa.me/573207857044" target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="mt-2 inline-flex w-full items-center justify-center gap-2 rounded-full bg-primary px-6 py-3.5 text-on-primary font-label text-label-lg uppercase transition-colors duration-state-change ease-state-change hover:bg-gold-light focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-light">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chat</span>
+            <span data-design-text-token="label-lg">Cotizar por WhatsApp</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-surface-container-low py-10">
+    <div class="mx-auto flex max-w-7xl flex-col items-start justify-between gap-6 px-5 sm:flex-row sm:items-center lg:px-8">
+      <div class="flex items-center gap-3">
+        <img src="img/logo.jpg" alt="" width="56" height="56" class="h-14 w-14 shrink-0 rounded-full">
+        <div class="flex flex-col">
+          <span class="font-title text-title-lg uppercase text-white leading-none" data-design-text-token="title-lg">PXELES360 S.A.S</span>
+          <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Todos los derechos reservados.</span>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-6">
+        <a href="https://www.instagram.com/pxeles360_s.a.s/" target="_blank" rel="noopener noreferrer" class="font-label text-label-lg uppercase text-on-surface transition-colors duration-state-change ease-state-change hover:text-primary" data-design-text-token="label-lg">Instagram</a>
+        <a href="https://threads.com/@pxeles360_s.a.s" target="_blank" rel="noopener noreferrer" class="font-label text-label-lg uppercase text-on-surface transition-colors duration-state-change ease-state-change hover:text-primary" data-design-text-token="label-lg">Threads</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var toggle = document.getElementById('mobile-menu-toggle');
+      var nav = document.getElementById('mobile-nav');
+      if (!toggle || !nav) return;
+
+      toggle.addEventListener('click', function () {
+        var isHidden = nav.classList.contains('hidden');
+        nav.classList.toggle('hidden');
+        toggle.setAttribute('aria-expanded', isHidden ? 'true' : 'false');
+      });
+
+      var links = nav.querySelectorAll('a');
+      links.forEach(function (link) {
+        link.addEventListener('click', function () {
+          nav.classList.add('hidden');
+          toggle.setAttribute('aria-expanded', 'false');
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>
